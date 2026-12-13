@@ -8,20 +8,6 @@ Hi there, welcome to my profile 👋
   </a>
 </p>
 
-## GitHub Contributions · Since Joining
-
-From **July 15, 2026**, the day I joined GitHub, through the latest daily update.
-
-![All-time GitHub contributions: cumulative totals and yearly 3D calendars](./profile-3d-contrib/profile-green.svg)
-
-<details>
-
-
-- Counts follow [GitHub's contribution rules](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference). They measure contributions, **not lines of code**.
-
-- [Daily source data](./assets/contribution-history.json) · [Automatic update workflow](https://github.com/ilovemiku520/ilovemiku520/actions/workflows/profile-3d-contrib.yml)
-
-</details>
 
 ## Contact
 - Google Email: [hatsunemikuismymaster@gmail.com](mailto:hatsunemikuismymaster@gmail.com)
