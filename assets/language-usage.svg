@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-labelledby="title desc">
   <title id="title">Language usage across public repositories</title>
-  <desc id="desc">JavaScript 60.3 percent, Python 31.8 percent, TypeScript 3.4 percent, CSS 2.1 percent, HTML 1.9 percent, Other 0.5 percent.</desc>
+  <desc id="desc">JavaScript 61.3 percent, Python 33.6 percent, HTML 1.9 percent, CSS 1.6 percent, TypeScript 0.7 percent, Other 0.8 percent.</desc>
   <style>
     .label { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #24292f; }
     .value { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #57606a; }
@@ -14,12 +14,12 @@
 
   <g transform="rotate(-90 145 145)" fill="none" stroke-width="48">
     <circle cx="145" cy="145" r="88" pathLength="100" stroke="#d8dee4" opacity="0.35" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#F1E05A" stroke-dasharray="60.2802 39.7198" stroke-dashoffset="-0.0000" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3572A5" stroke-dasharray="31.8433 68.1567" stroke-dashoffset="-60.2802" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3178C6" stroke-dasharray="3.3634 96.6366" stroke-dashoffset="-92.1235" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#563D7C" stroke-dasharray="2.0978 97.9022" stroke-dashoffset="-95.4869" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#E34C26" stroke-dasharray="1.9198 98.0802" stroke-dashoffset="-97.5847" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#8C959F" stroke-dasharray="0.4955 99.5045" stroke-dashoffset="-99.5045" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#F1E05A" stroke-dasharray="61.3059 38.6941" stroke-dashoffset="-0.0000" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3572A5" stroke-dasharray="33.5820 66.4180" stroke-dashoffset="-61.3059" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#E34C26" stroke-dasharray="1.9377 98.0623" stroke-dashoffset="-94.8879" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#563D7C" stroke-dasharray="1.6105 98.3895" stroke-dashoffset="-96.8256" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3178C6" stroke-dasharray="0.7479 99.2521" stroke-dashoffset="-98.4361" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#8C959F" stroke-dasharray="0.8160 99.1840" stroke-dashoffset="-99.1840" />
   </g>
 
   <text x="145" y="139" text-anchor="middle" class="label">Public repos</text>
@@ -28,27 +28,27 @@
   <g transform="translate(300 47)">
     <circle cx="7" cy="7" r="7" fill="#F1E05A" />
     <text x="25" y="12" class="label">JavaScript</text>
-    <text x="235" y="12" text-anchor="end" class="value">60.3%</text>
+    <text x="235" y="12" text-anchor="end" class="value">61.3%</text>
 
     <circle cx="7" cy="43" r="7" fill="#3572A5" />
     <text x="25" y="48" class="label">Python</text>
-    <text x="235" y="48" text-anchor="end" class="value">31.8%</text>
+    <text x="235" y="48" text-anchor="end" class="value">33.6%</text>
 
-    <circle cx="7" cy="79" r="7" fill="#3178C6" />
-    <text x="25" y="84" class="label">TypeScript</text>
-    <text x="235" y="84" text-anchor="end" class="value">3.4%</text>
+    <circle cx="7" cy="79" r="7" fill="#E34C26" />
+    <text x="25" y="84" class="label">HTML</text>
+    <text x="235" y="84" text-anchor="end" class="value">1.9%</text>
 
     <circle cx="7" cy="115" r="7" fill="#563D7C" />
     <text x="25" y="120" class="label">CSS</text>
-    <text x="235" y="120" text-anchor="end" class="value">2.1%</text>
+    <text x="235" y="120" text-anchor="end" class="value">1.6%</text>
 
-    <circle cx="7" cy="151" r="7" fill="#E34C26" />
-    <text x="25" y="156" class="label">HTML</text>
-    <text x="235" y="156" text-anchor="end" class="value">1.9%</text>
+    <circle cx="7" cy="151" r="7" fill="#3178C6" />
+    <text x="25" y="156" class="label">TypeScript</text>
+    <text x="235" y="156" text-anchor="end" class="value">0.7%</text>
 
     <circle cx="7" cy="187" r="7" fill="#8C959F" />
     <text x="25" y="192" class="label">Other</text>
-    <text x="235" y="192" text-anchor="end" class="value">0.5%</text>
+    <text x="235" y="192" text-anchor="end" class="value">0.8%</text>
   </g>
 
   <text x="310" y="278" text-anchor="middle" class="caption">Updated automatically from GitHub Linguist byte counts</text>
