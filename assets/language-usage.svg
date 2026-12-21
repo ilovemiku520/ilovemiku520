@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-labelledby="title desc">
   <title id="title">Language usage across public repositories</title>
-  <desc id="desc">JavaScript 61.3 percent, Python 33.6 percent, HTML 1.9 percent, CSS 1.6 percent, TypeScript 0.7 percent, Other 0.8 percent.</desc>
+  <desc id="desc">JavaScript 58.7 percent, Python 36.3 percent, HTML 1.9 percent, CSS 1.5 percent, TypeScript 0.7 percent, Other 0.9 percent.</desc>
   <style>
     .label { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #24292f; }
     .value { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #57606a; }
@@ -14,12 +14,12 @@
 
   <g transform="rotate(-90 145 145)" fill="none" stroke-width="48">
     <circle cx="145" cy="145" r="88" pathLength="100" stroke="#d8dee4" opacity="0.35" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#F1E05A" stroke-dasharray="61.3059 38.6941" stroke-dashoffset="-0.0000" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3572A5" stroke-dasharray="33.5820 66.4180" stroke-dashoffset="-61.3059" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#E34C26" stroke-dasharray="1.9377 98.0623" stroke-dashoffset="-94.8879" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#563D7C" stroke-dasharray="1.6105 98.3895" stroke-dashoffset="-96.8256" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3178C6" stroke-dasharray="0.7479 99.2521" stroke-dashoffset="-98.4361" />
-    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#8C959F" stroke-dasharray="0.8160 99.1840" stroke-dashoffset="-99.1840" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#F1E05A" stroke-dasharray="58.6936 41.3064" stroke-dashoffset="-0.0000" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3572A5" stroke-dasharray="36.2771 63.7229" stroke-dashoffset="-58.6936" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#E34C26" stroke-dasharray="1.8551 98.1449" stroke-dashoffset="-94.9707" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#563D7C" stroke-dasharray="1.5418 98.4582" stroke-dashoffset="-96.8259" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#3178C6" stroke-dasharray="0.7160 99.2840" stroke-dashoffset="-98.3677" />
+    <circle cx="145" cy="145" r="88" pathLength="100" stroke="#8C959F" stroke-dasharray="0.9163 99.0837" stroke-dashoffset="-99.0837" />
   </g>
 
   <text x="145" y="139" text-anchor="middle" class="label">Public repos</text>
@@ -28,11 +28,11 @@
   <g transform="translate(300 47)">
     <circle cx="7" cy="7" r="7" fill="#F1E05A" />
     <text x="25" y="12" class="label">JavaScript</text>
-    <text x="235" y="12" text-anchor="end" class="value">61.3%</text>
+    <text x="235" y="12" text-anchor="end" class="value">58.7%</text>
 
     <circle cx="7" cy="43" r="7" fill="#3572A5" />
     <text x="25" y="48" class="label">Python</text>
-    <text x="235" y="48" text-anchor="end" class="value">33.6%</text>
+    <text x="235" y="48" text-anchor="end" class="value">36.3%</text>
 
     <circle cx="7" cy="79" r="7" fill="#E34C26" />
     <text x="25" y="84" class="label">HTML</text>
@@ -40,7 +40,7 @@
 
     <circle cx="7" cy="115" r="7" fill="#563D7C" />
     <text x="25" y="120" class="label">CSS</text>
-    <text x="235" y="120" text-anchor="end" class="value">1.6%</text>
+    <text x="235" y="120" text-anchor="end" class="value">1.5%</text>
 
     <circle cx="7" cy="151" r="7" fill="#3178C6" />
     <text x="25" y="156" class="label">TypeScript</text>
@@ -48,7 +48,7 @@
 
     <circle cx="7" cy="187" r="7" fill="#8C959F" />
     <text x="25" y="192" class="label">Other</text>
-    <text x="235" y="192" text-anchor="end" class="value">0.8%</text>
+    <text x="235" y="192" text-anchor="end" class="value">0.9%</text>
   </g>
 
   <text x="310" y="278" text-anchor="middle" class="caption">Updated automatically from GitHub Linguist byte counts</text>
