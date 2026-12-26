@@ -4,7 +4,7 @@ Hi there, welcome to my profile 👋
 
 <p align="center">
   <a href="https://x.com/Sanye_mitsuyo/status/2094375527863963797">
-    <img src="https://raw.githubusercontent.com/ilovemiku520/ilovemiku520/main/assets/miku.webp" alt="Hatsune Miku offering a graphics card — animation by 三夜 (@Sanye_mitsuyo)" width="600" height="418">
+    <img src="https://cdn.jsdelivr.net/gh/ilovemiku520/ilovemiku520@main/assets/miku.webp" alt="Hatsune Miku offering a graphics card — animation by 三夜 (@Sanye_mitsuyo)" width="600" height="418">
   </a>
 </p>
 
