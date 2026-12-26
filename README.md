@@ -11,3 +11,5 @@ Hi there, welcome to my profile 👋
 
 ## Contact
 - Google Email: [hatsunemikuismymaster@gmail.com](mailto:hatsunemikuismymaster@gmail.com)
+
+[MITNC-1.0](LICENSE) covers my original contributions only. Third-party works, including the animation by 三夜 (@Sanye_mitsuyo), retain their own rights. Starring the repository is optional, including where older comments ask for a star.
